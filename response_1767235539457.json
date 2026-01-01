@@ -1,0 +1,16 @@
+{
+  "id": 4,
+  "companyId": 1,
+  "name": "string1",
+  "description": "string2",
+  "serialNumber": "string3",
+  "assetTag": "string4",
+  "purchasePrice": 5000000000,
+  "purchaseDate": "2026-01-01",
+  "depreciationRate": 2,
+  "salvageValue": 56,
+  "available": true,
+  "archived": false,
+  "createdAt": "2026-01-01T03:45:39.331571",
+  "updatedAt": "2026-01-01T03:45:39.331613"
+}
